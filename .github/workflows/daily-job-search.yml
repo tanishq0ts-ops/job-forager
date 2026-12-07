@@ -42,7 +42,7 @@ jobs:
         run: |
           python -m jobforager.cli search \
             --sources all \
-            --title-keywords "Data Analyst,Business Intelligence,BI Analyst,BI Developer,Pricing Analyst,Pricing Manager,Financial Analyst,Finance Analyst,Controller,Controlling,FP&A,Business Analyst,Commercial Analyst,Supply Chain Analyst,Inventory Analyst,Operations Analyst,Reporting Analyst,Investment Analyst,Revenue Analyst,Finance Graduate,Sales Analyst,Power BI,Process Analyst,Junior Consultant" \
+            --title-keywords "Data Analyst,Business Intelligence,BI Analyst,BI Developer,Power BI,Reporting Analyst,Pricing Analyst,Pricing Manager,Commercial Analyst,Business Analyst,Supply Chain Analyst,Inventory Analyst,Operations Analyst,Process Analyst,Sales Analyst,Financial Analyst,Finance Analyst,Controller,Controlling,FP&A,Finance Graduate,Corporate Finance,Corporate Development,M&A,Investment Banking,Investment Analyst,Transaction Advisory,Transaction Services,Financial Due Diligence,Valuation,Financial Modelling,Financial Modeling,Equity Research,Credit Analyst,Risk Analyst,Treasury,Debt Advisory,Capital Markets,Strategic Finance,Revenue Analyst,Junior Consultant,Graduate Trainee" \
             --location "Germany,Deutschland,Berlin,Hamburg,Munich,München,Frankfurt,Düsseldorf,Cologne,Köln,Hannover,Hanover,Stuttgart,Leipzig,Bonn,Bremen,Essen,Dortmund,Wiesbaden,Heidelberg,Mannheim,Nuremberg,Nürnberg,Dresden,Karlsruhe,Aachen" \
             --last 7d \
             --since-last-run \
